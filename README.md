@@ -12,9 +12,9 @@ Before joining Alibaba, I received my PhD from Princeton University, and my BE f
 
 ## Selected works
 
-* Connect the Dots: Training LLMs for Long-Lifecycle Agents with Cross-Domain Generalization Via Reinforcement Learning. [[arXiv]](https://arxiv.org/abs/2606.20002) [[GitHub]](https://github.com/agentscope-ai/Trinity-RFT/tree/research/cod/examples/research_cod)
-* Group-Relative REINFORCE Is Secretly an Off-Policy Algorithm: Demystifying Some Myths About GRPO and Its Friends. *ICLR 2026* [[arXiv]](https://arxiv.org/abs/2509.24203)
-* Trinity-RFT: A General-Purpose and Unified Framework for Reinforcement Fine-Tuning of Large Language Models. [[GitHub]](https://github.com/agentscope-ai/Trinity-RFT) [[arXiv]](https://arxiv.org/abs/2505.17826)
+* Connect the Dots (CoD): Training LLMs for Long-Lifecycle Agents Via Reinforcement Learning. [[arXiv]](https://arxiv.org/abs/2606.20002) [[GitHub]](https://github.com/agentscope-ai/Trinity-RFT/tree/research/cod/examples/research_cod)
+* Group-Relative REINFORCE Is Secretly an Off-Policy Algorithm. *ICLR 2026* [[arXiv]](https://arxiv.org/abs/2509.24203)
+* Trinity-RFT: A General-Purpose and Unified Framework for LLM-RL. [[GitHub]](https://github.com/agentscope-ai/Trinity-RFT) [[arXiv]](https://arxiv.org/abs/2505.17826)
 * Provable Scaling Laws for the Test-Time Compute of Large Language Models. *NeurIPS 2025*. [[arXiv]](https://arxiv.org/abs/2411.19477)
 * EE-LLM: Large-Scale Training and Inference of Early-Exit Large Language Models with 3D Parallelism. *ICML 2024* [[arXiv]](https://arxiv.org/abs/2312.04916)
 * Learning Mixtures of Linear Dynamical Systems. *ICML 2022, Outstanding Paper Award* [[arXiv]](https://arxiv.org/abs/2201.11211)

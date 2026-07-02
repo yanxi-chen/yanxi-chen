@@ -3,11 +3,13 @@
 
 ## About me
 
-I am an engineer and researcher at Tongyi Lab, Alibaba Group. My work spans various aspects of large language models (LLMs): model architecture, pre-training, post-training, inference, and applications. I strive to bridge practice and theory, algorithms and infrastructure.
+I am an engineer and researcher at Tongyi Lab, Alibaba Group. My work in the past three years has spanned various aspects of large language models (LLMs): model architecture, pre-training, post-training, inference, and applications. I strive to bridge practice and theory, algorithms and infrastructure.
 
 My recent focus is on [CoD ("Connect the Dots")](https://arxiv.org/abs/2606.20002), a framework aimed at training LLMs for long-lifecycle agentic deployment, with cross-domain generalization and via end-to-end reinforcement learning.
 
 Before joining Alibaba, I received my PhD from Princeton University, and my BE from Tsinghua University.
+
+Contact: yxchen0@outlook.com
 
 
 ## Selected works
